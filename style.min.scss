@@ -7,28 +7,13 @@
 
  $gray-three: #666666;
  $gray-four: #f8f8f8;
-.hp-nav-shell[data-hp-nav-tone="dark"]
- {
-    color: #4c5d56;
-}
-
-.hp-nav-shell {
-    color: #ffffff;
-    transition: color 180ms ease, border-color 180ms ease;
-}
-.backdrop-blur-md, .backdrop-blur-sm {
-    -webkit-backdrop-filter: var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia);
-    backdrop-filter: var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia);
-}
-.backdrop-blur-md {
-    --tw-backdrop-blur: blur(12px);
-}
 
  *,
  *::before,
  *::after {
      box-sizing: border-box;
  }
+
 
 
  div {
